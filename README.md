@@ -31,6 +31,8 @@ Spiking Patches is implemented in Rust. See *src/* and *sp/tokenizer.py* if you 
   title  = {Spiking Patches: Asynchronous, Sparse, and Efficient Tokens for Event Cameras},
   booktitle = {2026 {{IEEE}}/{{RSJ}} International Conference on Intelligent Robots & Systems (IROS)},
   year   = {2026},
+  pages={5007-5014},
+  doi={10.1109/IROS61738.2026.11776798}
 }
 ```
 
